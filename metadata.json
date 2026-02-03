@@ -1,0 +1,5 @@
+
+{
+  "name": "CSV to Invoice PDF Generator",
+  "description": "An application to automatically generate and merge invoices into a single PDF from an uploaded CSV file. It uses two distinct templates based on the invoice type specified in the CSV."
+}
